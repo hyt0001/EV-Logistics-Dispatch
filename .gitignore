@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# 运行日志（自动生成，不需要追踪）
+run_logs/map_run_*.txt
+
+# 报告（自动生成）
+algorithm_report.txt
+value_strategy_analysis.txt
+
+# 视频文件（体积大）
+*.mp4
+
+# Windows 系统文件
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.cursor
+
+# 虚拟环境
+venv/
+env/
+.env
+
