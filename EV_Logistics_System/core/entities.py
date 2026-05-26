@@ -12,7 +12,7 @@ class Task:
         self.deadline = deadline
         self.value = value
         self.assigned_vehicle_id = None
-        
+
         self.pickup_time = None
         self.complete_time = None
         
@@ -76,16 +76,19 @@ class Vehicle:
         self.current_load = 0.0
         self.speed = speed
         self.energy_consumption = energy_consumption
-        
-        self.status = "IDLE" 
-        self.current_task = None 
-        
+        self.max_load = 10
+        self.status = "IDLE"
+        self.just_picked = False
+        self.current_task = None
+        self.route = []
+        self.route_index = -1
+
         self.path = []
         self.target_node = None
         self.distance_to_target = 0.0
         self.visual_path = []  # remaining planned nodes for drawing
         self.total_distance_traveled = 0.0
-        
+
         # 标记：是否刚刚到达目的地（需要在下一帧处理）
         self.just_arrived = False
 
@@ -121,21 +124,31 @@ class Vehicle:
         """准备前往下一个节点"""
         if not self.path:
             self.target_node = None
-            self.distance_to_target = 0.0
+            self.distance_to_target = None
             self.just_arrived = True
             return
 
         self.target_node = self.path.pop(0)
-        self.distance_to_target = -1.0  # Will be set by simulation
+        # 修复：从 -1.0 改为 0.0，后续由 simulation 计算真实距离
+        self.distance_to_target = None
         # 更新剩余可视化路径（包含当前目标和之后节点）
         self.visual_path = [self.target_node] + list(self.path)
 
     def arrive_at_destination(self):
-        """到达目标节点"""
-        self.target_node = None
-        self.distance_to_target = 0.0
-        self.just_arrived = True
-        self.visual_path = []
+
+        # 如果还有路径
+        if self.path:
+
+            # 去下一个节点
+            self.target_node = self.path.pop(0)
+
+            self.distance_to_target = None
+
+        else:
+
+            # 完成路径
+            self.target_node = None
+            self.distance_to_target = None
 
     def charge(self, amount):
         self.battery += amount
@@ -153,3 +166,4 @@ class Vehicle:
         if self.target_node is not None:
             state_info += f"->{self.target_node}"
         return f"Vehicle({self.id}, St:{state_info}, Bat:{self.battery:.1f})"
+
