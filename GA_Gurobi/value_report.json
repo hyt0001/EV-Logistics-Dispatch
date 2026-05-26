@@ -1,0 +1,37 @@
+{
+  "strategy": "value",
+  "total_score": 4653.88,
+  "tasks_completed": 39,
+  "total_tasks_generated": 47,
+  "task_completion_rate": 83.0,
+  "tasks_expired": 0,
+  "total_distance": 1683.8,
+  "avg_distance_per_vehicle": 561.27,
+  "average_completion_time": 91.21,
+  "min_completion_time": 8,
+  "max_completion_time": 220,
+  "on_time_deliveries": 34,
+  "late_deliveries": 5,
+  "score_per_distance": 2.764,
+  "vehicle_utilization": [
+    {
+      "vehicle_id": 0,
+      "distance": 569.8688067416385,
+      "battery_used": 170.96064202249823,
+      "final_battery_pct": 43
+    },
+    {
+      "vehicle_id": 1,
+      "distance": 560.9000145772585,
+      "battery_used": 168.27000437318412,
+      "final_battery_pct": 43
+    },
+    {
+      "vehicle_id": 2,
+      "distance": 553.0346578037875,
+      "battery_used": 165.91039734114293,
+      "final_battery_pct": 44
+    }
+  ],
+  "simulation_steps": 500
+}

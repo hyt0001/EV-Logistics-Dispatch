@@ -1,0 +1,38 @@
+2026-03-08 22:30:27,874 - INFO - 训练日志文件: D:\Data Structure\Large-scale dispatching operation for new energy logistics vehicles\run_logs\training_log_1772980227.txt
+2026-03-08 22:30:27,875 - INFO - ============================================================
+2026-03-08 22:30:27,886 - INFO - 设备: cpu  |  观察维度: 93  |  动作维度: 36
+2026-03-08 22:30:27,886 - INFO - 训练参数: episodes=200, lr=0.0001, gamma=0.99, batch_size=64, buffer_size=50000
+2026-03-08 22:30:27,886 - INFO - ============================================================
+2026-03-08 22:30:29,230 - INFO - 开始训练...
+2026-03-08 22:30:38,538 - INFO - Episode   10/200  |  Reward:  -534.11  |  Avg(20): -458.36  |  Loss:  3.8550  |  ε: 0.990  |  Steps: 500  |  Tasks:   5  |  Buffer:  4773  |  Time:      9s
+2026-03-08 22:30:48,660 - INFO - Episode   20/200  |  Reward:  -463.73  |  Avg(20): -462.83  |  Loss:  7.7771  |  ε: 0.980  |  Steps: 500  |  Tasks:  15  |  Buffer:  9604  |  Time:     19s
+2026-03-08 22:30:59,229 - INFO - Episode   30/200  |  Reward:  -462.50  |  Avg(20): -461.10  |  Loss: 10.8284  |  ε: 0.970  |  Steps: 500  |  Tasks:  11  |  Buffer: 14387  |  Time:     30s
+2026-03-08 22:31:10,527 - INFO - Episode   40/200  |  Reward:  -489.39  |  Avg(20): -458.39  |  Loss: 13.9598  |  ε: 0.961  |  Steps: 500  |  Tasks:  10  |  Buffer: 19197  |  Time:     41s
+2026-03-08 22:31:21,124 - INFO - Episode   50/200  |  Reward:  -441.93  |  Avg(20): -452.81  |  Loss: 17.6273  |  ε: 0.951  |  Steps: 462  |  Tasks:  13  |  Buffer: 23913  |  Time:     52s
+2026-03-08 22:31:33,154 - INFO - Episode   60/200  |  Reward:  -434.14  |  Avg(20): -459.83  |  Loss: 17.6956  |  ε: 0.942  |  Steps: 483  |  Tasks:  12  |  Buffer: 28797  |  Time:     64s
+2026-03-08 22:31:44,829 - INFO - Episode   70/200  |  Reward:  -497.65  |  Avg(20): -461.85  |  Loss: 17.0834  |  ε: 0.932  |  Steps: 500  |  Tasks:   3  |  Buffer: 33622  |  Time:     76s
+2026-03-08 22:31:55,771 - INFO - Episode   80/200  |  Reward:  -379.19  |  Avg(20): -448.31  |  Loss: 16.4396  |  ε: 0.923  |  Steps: 435  |  Tasks:  17  |  Buffer: 38320  |  Time:     87s
+2026-03-08 22:32:06,945 - INFO - Episode   90/200  |  Reward:  -448.54  |  Avg(20): -453.14  |  Loss: 17.1303  |  ε: 0.914  |  Steps: 500  |  Tasks:  11  |  Buffer: 43087  |  Time:     98s
+2026-03-08 22:32:18,275 - INFO - Episode  100/200  |  Reward:  -427.25  |  Avg(20): -454.09  |  Loss: 16.3587  |  ε: 0.905  |  Steps: 453  |  Tasks:  12  |  Buffer: 47802  |  Time:    109s
+2026-03-08 22:32:29,792 - INFO - Episode  110/200  |  Reward:  -410.16  |  Avg(20): -438.76  |  Loss: 19.1445  |  ε: 0.896  |  Steps: 440  |  Tasks:  17  |  Buffer: 50000  |  Time:    121s
+2026-03-08 22:32:40,321 - INFO - Episode  120/200  |  Reward:  -407.33  |  Avg(20): -417.82  |  Loss: 16.2072  |  ε: 0.887  |  Steps: 439  |  Tasks:  16  |  Buffer: 50000  |  Time:    131s
+2026-03-08 22:32:51,912 - INFO - Episode  130/200  |  Reward:  -407.04  |  Avg(20): -408.04  |  Loss: 14.1401  |  ε: 0.878  |  Steps: 439  |  Tasks:  16  |  Buffer: 50000  |  Time:    143s
+2026-03-08 22:33:03,630 - INFO - Episode  140/200  |  Reward:  -423.62  |  Avg(20): -415.05  |  Loss: 15.6589  |  ε: 0.869  |  Steps: 441  |  Tasks:  13  |  Buffer: 50000  |  Time:    154s
+2026-03-08 22:33:15,272 - INFO - Episode  150/200  |  Reward:  -419.59  |  Avg(20): -421.82  |  Loss: 16.1211  |  ε: 0.861  |  Steps: 451  |  Tasks:  17  |  Buffer: 50000  |  Time:    166s
+2026-03-08 22:33:26,748 - INFO - Episode  160/200  |  Reward:  -468.63  |  Avg(20): -426.32  |  Loss: 18.4765  |  ε: 0.852  |  Steps: 500  |  Tasks:  16  |  Buffer: 50000  |  Time:    178s
+2026-03-08 22:33:38,717 - INFO - Episode  170/200  |  Reward:  -396.24  |  Avg(20): -433.00  |  Loss: 19.4116  |  ε: 0.844  |  Steps: 437  |  Tasks:  18  |  Buffer: 50000  |  Time:    189s
+2026-03-08 22:33:49,091 - INFO - Episode  180/200  |  Reward:  -459.28  |  Avg(20): -433.89  |  Loss: 20.2910  |  ε: 0.835  |  Steps: 475  |  Tasks:  13  |  Buffer: 50000  |  Time:    200s
+2026-03-08 22:33:59,118 - INFO - Episode  190/200  |  Reward:  -416.13  |  Avg(20): -430.64  |  Loss: 24.5160  |  ε: 0.827  |  Steps: 438  |  Tasks:  12  |  Buffer: 50000  |  Time:    210s
+2026-03-08 22:34:09,961 - INFO - Episode  200/200  |  Reward:  -500.82  |  Avg(20): -447.40  |  Loss: 20.0552  |  ε: 0.819  |  Steps: 500  |  Tasks:   7  |  Buffer: 50000  |  Time:    221s
+2026-03-08 22:34:10,548 - INFO - 奖励曲线已保存 → D:\Data Structure\Large-scale dispatching operation for new energy logistics vehicles\run_logs\dqn_reward_curve_1772980227.png
+2026-03-08 22:34:10,554 - INFO - 模型已保存 → dqn_model.pth
+2026-03-08 22:34:10,555 - INFO - ============================================================
+2026-03-08 22:34:10,555 - INFO - 训练完成!
+2026-03-08 22:34:10,555 - INFO -   总时长: 221.3秒 (3.7分钟)
+2026-03-08 22:34:10,555 - INFO -   最佳奖励: -379.19
+2026-03-08 22:34:10,555 - INFO -   最终奖励: -500.82
+2026-03-08 22:34:10,556 - INFO -   平均奖励: -442.39
+2026-03-08 22:34:10,556 - INFO -   平均损失: 15.6492
+2026-03-08 22:34:10,556 - INFO -   平均步数: 465.8
+2026-03-08 22:34:10,557 - INFO -   日志文件: D:\Data Structure\Large-scale dispatching operation for new energy logistics vehicles\run_logs\training_log_1772980227.txt
+2026-03-08 22:34:10,557 - INFO - ============================================================

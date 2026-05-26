@@ -1,0 +1,30 @@
+[
+  {
+    "wait_lambda": 0,
+    "completed": 35,
+    "failed_unserved": 12,
+    "total_distance": 1672.65,
+    "final_score": 5108.05
+  },
+  {
+    "wait_lambda": 0.01,
+    "completed": 33,
+    "failed_unserved": 14,
+    "total_distance": 1663.79,
+    "final_score": 5079.37
+  },
+  {
+    "wait_lambda": 0.02,
+    "completed": 35,
+    "failed_unserved": 12,
+    "total_distance": 1631.79,
+    "final_score": 5406.07
+  },
+  {
+    "wait_lambda": 0.05,
+    "completed": 33,
+    "failed_unserved": 14,
+    "total_distance": 1632.88,
+    "final_score": 5029.25
+  }
+]

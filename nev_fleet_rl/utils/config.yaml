@@ -1,0 +1,50 @@
+## NEV Fleet RL 配置（MVP）
+
+# ===== 环境与地图 =====
+map_width: 7000.0
+map_height: 7000.0
+grid_size: 500.0
+graphml_path: university_city_map.graphml
+use_graphml: true
+
+# ===== 车辆与充电站 =====
+num_vehicles: 3
+num_stations: 2
+num_plugs: 2
+battery_capacity: 100.0
+max_load: 50.0
+speed: 10.0
+energy_consumption: 0.5
+charging_speed: 5.0
+
+# ===== 订单生成 =====
+task_generation_prob: 0.2
+max_task_weight: 10.0
+max_task_value: 10.0
+max_task_deadline: 200
+
+# ===== 训练控制 =====
+max_episodes: 20
+max_steps: 200
+dt: 5
+state_dim: 8
+soc_charge_threshold: 0.2
+
+# ===== PPO 超参 =====
+gamma: 0.99
+lambda: 0.95
+eps: 0.2
+k_epochs: 4
+lr: 0.0003
+batch_size: 32
+entropy_coef: 0.01
+vf_coef: 0.5
+update_timestep: 200
+
+# ===== 模型保存 =====
+save_freq: 5
+checkpoint_dir: checkpoints
+
+# ===== 评估输出 =====
+eval_metrics_path: eval_metrics.jsonl
+

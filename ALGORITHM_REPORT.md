@@ -642,3 +642,27 @@ pip install pygame --upgrade
 
 **祝您的大作业取得满分！** 🏆🎉
 
+
+
+## Reinforcement Learning (DQN) Strategy
+
+### Overview
+This project includes a DQN-based dispatcher built on a custom (pseudo-Gym) environment. The policy selects a centralized action `(vehicle_id, target_id)` and learns from online interaction with the dynamic task stream.
+
+### MDP Formulation
+- State: time, per-vehicle status (pos, battery, load, idle), task candidates (pos, weight, value, deadline), station status (pos, queue).
+- Action: choose a vehicle and a task or charging station (masked by feasibility).
+- Reward: positive delivery reward with time decay, on-time bonus, charging bonus, cooperation bonus for split tasks, and no negative reward terms.
+
+### Cooperation Mechanism
+If task weight exceeds vehicle capacity, the environment splits it into multiple sub-tasks. This converts multi-vehicle cooperation into repeated assignments while keeping the action space small.
+
+### Training Setup
+- Algorithm: DQN with replay buffer and target network.
+- Exploration: epsilon-greedy.
+- Stability: fixed random seed (42) for map/task generation during training.
+
+### Artifacts
+- Training script: `train_dqn.py`
+- Environment: `EV_Logistics_System/rl_env.py`
+- Evaluation: `eval_dqn.py` (renders frames and optional GIF)

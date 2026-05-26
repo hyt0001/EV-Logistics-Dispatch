@@ -10,8 +10,8 @@ CONNECTION_RADIUS = 50  # 增大连接半径，确保连通
 NUM_VEHICLES = 3  # 3辆车（小规模测试）
 BATTERY_CAPACITY = 300.0  # 适当的电池容量
 MAX_LOAD = 50.0
-SPEED = 1.2  # 慢速移动，便于观察完整路径
-ENERGY_CONSUMPTION = 0.3
+SPEED = 1.8  # 慢速移动，便于观察完整路径
+ENERGY_CONSUMPTION = 0.4
 
 # 充电站设置
 NUM_STATIONS = 1  # 1个充电站（小规模测试）

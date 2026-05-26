@@ -177,6 +177,9 @@ class Simulation:
                      # 不加入 completed_tasks 避免重复统计完成数？或者加进去作为"子任务完成"
                      self.completed_tasks.append(task) 
                      
+                     if hasattr(self.scheduler, 'on_task_transfer'):
+                         self.scheduler.on_task_transfer(task, self.time)
+
                 else:
                     # 正常完成
                     task.complete_time = self.time
@@ -184,7 +187,9 @@ class Simulation:
                     self.active_tasks.remove(task)
                     self.completed_tasks.append(task)
                     
-                    self._calculate_score(task)
+                    score = self._calculate_score(task)
+                    if hasattr(self.scheduler, 'on_task_complete'):
+                        self.scheduler.on_task_complete(task, score, self.time)
                     print(f"[T={self.time}] V{vehicle.id} delivered Task {task.id}! Score: +{self.total_score:.1f}")
                 
                 vehicle.current_task = None
@@ -208,6 +213,7 @@ class Simulation:
                 score -= (task.complete_time - task.deadline) * 1.0
         
         self.total_score += score
+        return score
 
     def _generate_new_tasks(self):
         if random.random() < config.TASK_GENERATION_PROBABILITY:
@@ -234,6 +240,8 @@ class Simulation:
             path, dist = self.graph.get_shortest_path(vehicle.loc, task.location)
             print(f"[T={self.time}] V{vid} starting Task {task.id}, path length: {len(path)}, dist: {dist:.1f}")
             vehicle.assign_task(task, path)
+            if hasattr(self.scheduler, 'on_assign'):
+                self.scheduler.on_assign(vehicle, task, self.time)
 
     def _check_expired_tasks(self):
         for task in self.pending_tasks[:]:
@@ -241,6 +249,8 @@ class Simulation:
                 task.status = "EXPIRED"
                 self.pending_tasks.remove(task)
                 self.total_score -= 50
+                if hasattr(self.scheduler, 'on_task_expired'):
+                    self.scheduler.on_task_expired(task, -50, self.time)
 
     def _prepare_run_log(self):
         """Create a file path for the current simulation run log."""

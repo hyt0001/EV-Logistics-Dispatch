@@ -1,0 +1,37 @@
+{
+  "strategy": "oracle",
+  "total_score": 0,
+  "tasks_completed": 0,
+  "total_tasks_generated": 2,
+  "task_completion_rate": 0.0,
+  "tasks_expired": 0,
+  "total_distance": 11.13,
+  "avg_distance_per_vehicle": 3.71,
+  "average_completion_time": 0,
+  "min_completion_time": 0,
+  "max_completion_time": 0,
+  "on_time_deliveries": 0,
+  "late_deliveries": 0,
+  "score_per_distance": 0.0,
+  "vehicle_utilization": [
+    {
+      "vehicle_id": 0,
+      "distance": 11.129250041630069,
+      "battery_used": 3.3387750124891227,
+      "final_battery_pct": 98
+    },
+    {
+      "vehicle_id": 1,
+      "distance": 0.0,
+      "battery_used": 0.0,
+      "final_battery_pct": 100
+    },
+    {
+      "vehicle_id": 2,
+      "distance": 0.0,
+      "battery_used": 0.0,
+      "final_battery_pct": 100
+    }
+  ],
+  "simulation_steps": 10
+}

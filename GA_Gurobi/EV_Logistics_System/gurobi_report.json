@@ -1,0 +1,37 @@
+{
+  "strategy": "gurobi",
+  "total_score": 493.53,
+  "tasks_completed": 3,
+  "total_tasks_generated": 5,
+  "task_completion_rate": 60.0,
+  "tasks_expired": 0,
+  "total_distance": 41.15,
+  "avg_distance_per_vehicle": 13.72,
+  "average_completion_time": 15.0,
+  "min_completion_time": 3,
+  "max_completion_time": 9,
+  "on_time_deliveries": 3,
+  "late_deliveries": 0,
+  "score_per_distance": 11.993,
+  "vehicle_utilization": [
+    {
+      "vehicle_id": 0,
+      "distance": 37.22067465397735,
+      "battery_used": 11.166202396193569,
+      "final_battery_pct": 96
+    },
+    {
+      "vehicle_id": 1,
+      "distance": 3.9310589378160317,
+      "battery_used": 1.1793176813448554,
+      "final_battery_pct": 99
+    },
+    {
+      "vehicle_id": 2,
+      "distance": 0.0,
+      "battery_used": 0.0,
+      "final_battery_pct": 100
+    }
+  ],
+  "simulation_steps": 40
+}

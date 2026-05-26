@@ -1,0 +1,73 @@
+{
+  "rl_eval": {
+    "source": "eval_metrics.jsonl",
+    "episodes": 120,
+    "reward_mean": -3595.4843683492377,
+    "reward_std": 11311.831569936152,
+    "served_rate_mean": 0.14895400277079845,
+    "avg_soc_mean": 0.1555237892042587,
+    "expired_mean": 44.86666666666667
+  },
+  "cost_benefit_logs": [
+    {
+      "file": "run_logs\\性价比优先中规模示例1.txt",
+      "sim_time": 500,
+      "map_width": 100,
+      "map_height": 100,
+      "nodes": 30,
+      "vehicles": 10,
+      "stations": 3,
+      "speed": 1.5,
+      "battery_capacity": 300.0,
+      "energy_consumption": 0.3,
+      "task_generation_prob": 0.3,
+      "total_score": 14009.88,
+      "tasks_completed": 97,
+      "tasks_total": 145,
+      "completion_pct": 66.9,
+      "tasks_expired": 0,
+      "avg_completion_time": 100.6,
+      "total_distance": 6488.86
+    },
+    {
+      "file": "run_logs\\性价比优先大规模示例1.txt",
+      "sim_time": 500,
+      "map_width": 600,
+      "map_height": 600,
+      "nodes": 200,
+      "vehicles": 50,
+      "stations": 10,
+      "speed": 2.5,
+      "battery_capacity": 600.0,
+      "energy_consumption": 0.5,
+      "task_generation_prob": 0.7,
+      "total_score": 28763.06,
+      "tasks_completed": 138,
+      "tasks_total": 321,
+      "completion_pct": 43.0,
+      "tasks_expired": 0,
+      "avg_completion_time": 158.24,
+      "total_distance": 53611.52
+    },
+    {
+      "file": "run_logs\\性价比优先小规模示例1.txt",
+      "sim_time": 500,
+      "map_width": 100,
+      "map_height": 100,
+      "nodes": 10,
+      "vehicles": 3,
+      "stations": 1,
+      "speed": 1.8,
+      "battery_capacity": 300.0,
+      "energy_consumption": 0.4,
+      "task_generation_prob": 0.1,
+      "total_score": 5237.85,
+      "tasks_completed": 34,
+      "tasks_total": 40,
+      "completion_pct": 85.0,
+      "tasks_expired": 0,
+      "avg_completion_time": 59.09,
+      "total_distance": 2294.26
+    }
+  ]
+}

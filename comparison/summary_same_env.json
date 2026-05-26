@@ -1,0 +1,33 @@
+{
+  "cost_benefit": {
+    "episodes": 50,
+    "reward_mean": -586.2459231063935,
+    "reward_std": 23.22979460968367,
+    "served_rate_mean": 0.017775920772126988,
+    "served_rate_std": 0.01621332121211757,
+    "expired_mean": 0.16,
+    "expired_std": 0.3666060555964672,
+    "total_distance_mean": 41825.9741047298,
+    "total_distance_std": 1237.405835061813,
+    "avg_soc_mean": 0.8257251078969591,
+    "avg_soc_std": 0.005155857646090903
+  },
+  "rl": {
+    "episodes": 50,
+    "reward_mean": 2172.4259939282783,
+    "reward_std": 970.0393342907472,
+    "served_rate_mean": 0.23428091915888144,
+    "served_rate_std": 0.08143583762956921,
+    "expired_mean": 39.84,
+    "expired_std": 8.205754078693804,
+    "total_distance_mean": 0.0,
+    "total_distance_std": 0.0,
+    "avg_soc_mean": 0.2280263519728963,
+    "avg_soc_std": 0.06445061784878124
+  },
+  "episodes": 50,
+  "max_steps": 200,
+  "graphml": "university_city_map.graphml",
+  "rl_metrics_source": "eval_metrics.jsonl",
+  "rl_limit": 50
+}

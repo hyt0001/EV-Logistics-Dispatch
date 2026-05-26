@@ -35,3 +35,8 @@ venv/
 env/
 .env
 
+# 运行时产物
+cache/
+checkpoints/
+logs/
+

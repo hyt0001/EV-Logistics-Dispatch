@@ -1,0 +1,41 @@
+[
+  {
+    "id": 1,
+    "create_time": 14,
+    "location": 5,
+    "delivery_node_id": 8,
+    "final_delivery_node_id": null,
+    "weight": 4.676141978836963,
+    "deadline": 163.40543642679302,
+    "value": 10,
+    "original_task_id": null,
+    "status": "COMPLETED",
+    "_map_seed": 424242
+  },
+  {
+    "id": 2,
+    "create_time": 21,
+    "location": 0,
+    "delivery_node_id": 5,
+    "final_delivery_node_id": null,
+    "weight": 38.16270294366434,
+    "deadline": 142.8231251040752,
+    "value": 10,
+    "original_task_id": null,
+    "status": "COMPLETED",
+    "_map_seed": 424242
+  },
+  {
+    "id": 3,
+    "create_time": 40,
+    "location": 7,
+    "delivery_node_id": 5,
+    "final_delivery_node_id": null,
+    "weight": 46.59383669572818,
+    "deadline": 149.82764734454008,
+    "value": 10,
+    "original_task_id": null,
+    "status": "IN_PROGRESS",
+    "_map_seed": 424242
+  }
+]
